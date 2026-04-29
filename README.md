@@ -2,7 +2,6 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/LLM-8A2BE2?style=for-the-badge" alt="LLM" />
   <img src="https://img.shields.io/badge/AGENT-6A5ACD?style=for-the-badge" alt="Agent" />
