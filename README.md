@@ -13,7 +13,7 @@ My primary programming focus is Python, and my long-term interests are centered 
 
 I aspire to grow into a developer capable of building highly functional, standout applications. I channel my energy into creating robust AI-driven backends and intelligent systems that provide real-world value and sophisticated capabilities.
 
-I am currently a first-year student at the Polish-Japanese Academy of Information Technology (PJAIT). 
+I am currently a second year student at the Polish-Japanese Academy of Information Technology (PJAIT). 
 <br>
 
 <p align="left">
